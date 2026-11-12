@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "886278901572",
+    "project_id": "pokedex-7d98c",
+    "storage_bucket": "pokedex-7d98c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886278901572:android:ef9fc6b207ea291f709111",
+        "android_client_info": {
+          "package_name": "com.example.clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAv_ihj7jnElCJSi8aoXIQz2R9bllxOsw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
