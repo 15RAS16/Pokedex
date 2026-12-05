@@ -2,7 +2,6 @@ import 'package:clone/ageInfo.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:clone/auth.dart';
 import 'package:flutter/material.dart';
-import 'package:clone/ageInfo.dart';
 import 'package:clone/custom_widgets.dart';
 
 class signUp extends StatefulWidget {

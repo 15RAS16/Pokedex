@@ -1,7 +1,7 @@
 import 'package:clone/ageInfo.dart';
 import 'package:flutter/material.dart';
 import 'package:clone/signUp.dart';
-import 'package:clone/ageInfo.dart';
+
 
 class login extends StatefulWidget {
   login({super.key});
